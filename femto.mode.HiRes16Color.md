@@ -17,8 +17,15 @@ screen = new HiRes16Color( font );
 ```
 
 ## Operations
-`screen.clear( byte color )`
-The upper color nibble is ignored.
+In all operations, unless stated otherwise, the upper nibble of a color byte is ignored.
 
-`screen.setPixel( uint x, uint y, byte color )`
-The upper color nibble is ignored. Does not take camera offset into consideration.
+- `screen.clear( byte color )` Fills the entire screen with the specified color.
+
+- `screen.setPixel( uint x, uint y, byte color )` Plots a pixel in the framebuffer. Does not take camera offset into consideration.
+
+- `
+screen.fillTriangle( int x0, int y0,
+                        int x1, int y1,
+                        int x2, int y2,
+                        byte col )
+` Draws a filled triangle.
