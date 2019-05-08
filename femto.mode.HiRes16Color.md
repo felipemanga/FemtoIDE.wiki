@@ -6,9 +6,10 @@ A framebuffer-based mode with a 220x176 resolution and a 16-color palette.
 
 ## Initialization
 `HiRes16Color screen = new HiRes16Color( font );`
-** Draft API - Constructor signature might change to `HiRes16Color( pointer font, pointer palette )` **
 
-When instancing a screen, it's best to set references to whatever other screen modes to null first, as there might not be enough RAM to store both framebuffers simultaneously:
+_Draft API - Signature might change to `HiRes16Color( pointer font, pointer palette )`_
+
+When instancing a screen, it's best to set references to other screen modes to null first, as there might not be enough RAM to store both framebuffers simultaneously:
 
 ```cpp
 HiRes16Color screen = new HiRes16Color( font );
