@@ -17,7 +17,7 @@ screen = null;
 screen = new HiRes16Color( font );
 ```
 
-## Operations
+## Methods
 In all operations, unless stated otherwise, the upper nibble of a color byte is ignored.
 
 - `screen.clear( byte color )` 
