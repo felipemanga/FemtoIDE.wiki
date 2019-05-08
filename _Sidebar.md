@@ -2,6 +2,6 @@
 
 # Screen Modes
 
-* [femto.mode.ScreenMode](ScreenMode)
+* [ScreenMode](femto.mode.ScreenMode)
 
-    * [femto.mode.HiRes16Color](HiRes16Color)
+    * [HiRes16Color](femto.mode.HiRes16Color)
