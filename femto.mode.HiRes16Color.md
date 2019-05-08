@@ -19,13 +19,25 @@ screen = new HiRes16Color( font );
 ## Operations
 In all operations, unless stated otherwise, the upper nibble of a color byte is ignored.
 
-- `screen.clear( byte color )` Fills the entire screen with the specified color.
+- `screen.clear( byte color )` 
 
-- `screen.setPixel( uint x, uint y, byte color )` Plots a pixel in the framebuffer. Does not take camera offset into consideration.
+Fills the entire screen with the specified color.
 
-- `
-screen.fillTriangle( int x0, int y0,
+- `screen.setPixel( uint x, uint y, byte color )` 
+
+Plots a pixel in the framebuffer. Does not take camera offset into consideration.
+
+- `screen.fillTriangle( int x0, int y0,
                         int x1, int y1,
                         int x2, int y2,
-                        byte col )
-` Draws a filled triangle.
+                        byte color )` 
+
+Draws a filled triangle.
+
+- `screen.drawHLine( uint x, uint y, uint w, byte color )` 
+
+Draws a horizontal line `w` pixels wide.
+
+- `screen.flush()`
+
+Copies the framebuffer data to the LCD.
