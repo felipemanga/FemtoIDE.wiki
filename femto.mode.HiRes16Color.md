@@ -1,5 +1,3 @@
-# HiRes16Color
-
 ## Summary
 
 A framebuffer-based mode with a 220x176 resolution and a 16-color palette.
