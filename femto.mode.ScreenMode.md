@@ -1,5 +1,3 @@
-# ScreenMode
-
 ## Summary
 
 Abstract base class for all femto screen modes. Don't instance this directly.
