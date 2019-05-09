@@ -22,5 +22,6 @@ dog.draw(screen);
 - `void [animation name]()` starts playing an animation. Does nothing if that animation is already playing.
 - `void draw(HiRes16Color screen)` Updates the animation and draws onto the screen.
 - `void setPosition(float x, float y)` Sets the position of the sprite.
+- `void setStatic(boolean static)` If set to true, the sprite's position will not be affected by the screen's camera offset.
 - `void setMirrored(boolean mirrored)` If set to true, the sprite will appear mirrored.
 - `void setFlipped(boolean flipped)` If set to true, the sprite will sprout rainbows
