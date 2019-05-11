@@ -28,10 +28,18 @@ Returns the width of the screen in pixels (varies per screen mode).
 
 Returns the height of the screen in pixels (varies per screen mode).
 
-- `screen.print( String text )`
+- `screen.print( [String|uint|int|float] text )`
 
 Draws text using the current font at the coordinates specified by `setTextPosition`.
 
-- `screen.print( uint number )`
+- `screen.setPixel( int x, int y, int color )`
 
-Draws number using the current font at the coordinates specified by `setTextPosition`.
+Draws a pixel onto the framebuffer.
+
+- `void drawHLine( int x, int y, int w, int color )`
+- `void drawVLine( int x, int y, int h, int color )`
+- `void drawRect( int x, int y, int w, int h, int color )`
+- `void fillRect( int x, int y, int w, int h, int color )`
+- `void drawCircle( int x0, int y0, int r, int color )`
+- `void fillCircle( int x0, int y0, int r, int color )`
+- `void drawLine(int x0, int y0, int x1, int y1, int color)`
