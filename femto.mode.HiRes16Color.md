@@ -17,14 +17,11 @@ screen = new HiRes16Color( font );
 
 ## Methods
 In all operations, unless stated otherwise, only the lower nibble of the color is used.
+See also the drawing primitives in femto.mode.ScreenMode.
 
 - `screen.clear( int color )` 
 
 Fills the entire screen with the specified color.
-
-- `screen.setPixel( uint x, uint y, int color )` 
-
-Plots a pixel in the framebuffer. Does not take camera offset into consideration.
 
 - `screen.fillTriangle( int x0, int y0,
                         int x1, int y1,
