@@ -16,6 +16,10 @@ Returns an int with the average framerate. It is inaccurate for the first 64 fra
 
 Sets the coordinates for text drawing.
 
+- `screen.setTextColor( int color )`
+
+Sets the color used for text drawing.
+
 - `screen.width()`
 
 Returns the width of the screen in pixels (varies per screen mode).
