@@ -34,7 +34,7 @@ Draws text using the current font at the coordinates specified by `setTextPositi
 
 - `screen.setPixel( int x, int y, int color )`
 
-Draws a pixel onto the framebuffer.
+Plots a pixel in the framebuffer. Does not take camera offset into consideration.
 
 - `void drawHLine( int x, int y, int w, int color )`
 - `void drawVLine( int x, int y, int h, int color )`
