@@ -12,6 +12,12 @@ import femto.input.Button;
 if( Button.A.isPressed() ) gameOver();
 ```
 
+This can also be shortened using a static import:
+```
+import static femto.input.Button.*;
+if( B.isPressed() ) youWin();
+```
+
 The button names are: Up, Down, Left, Right, A, B, C, D (the flash button).
 
 ## Methods
