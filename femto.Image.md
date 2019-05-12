@@ -4,14 +4,14 @@ Lightweight class for images without animation or transparency.
 ## Utilization
 This is an abstract class, do not instance it directly. Instead, put a PNG image in your project and then import it.
 For example, if inside the `titleScreen` folder you have an image named `Background.png`:
-`
+```
 import tileScreen.Background;
 ...
 Background bg = new Background();
 bg.draw(screen, 0.0f, 0.0f);
 screen.flush();
 ...
-`
+```
 
 ## Methods
 - `int height()` Returns the height of the image in pixels.
