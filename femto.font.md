@@ -10,7 +10,6 @@ Each class in this package has a `font()` method that returns a `pointer` to its
 - Font3x5
 - Font5x7
 - FontC64
-- font
 - FontMonkey
 - Karateka
 - Koubit
