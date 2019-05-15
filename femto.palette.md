@@ -5,6 +5,8 @@ You can import Jasc `.pal` files for this: they will become classes with a `.pal
 `screen = new HiRes16Color( MyColors.palette(), font );`
 
 ## Built-in Palettes
+The following palettes are inside the `femto.palettes` package.
+
 - A64
 - Aap16
 - AndrewKensler16
