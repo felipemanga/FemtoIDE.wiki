@@ -55,8 +55,6 @@ The following palettes are inside the `femto.palettes` package.
 - PeachyPop16
 - Pico8
 - Psygnosia
-- rename
-- rename
 - RiscOs
 - RPlace
 - Simplejpc16
