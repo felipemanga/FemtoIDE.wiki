@@ -3,9 +3,9 @@
 A framebuffer-based mode with a 220x176 resolution and a 16-color palette.
 
 ## Initialization
-`HiRes16Color screen = new HiRes16Color( font );`
+`HiRes16Color screen = new HiRes16Color( palette, font );`
 
-_Draft API - Signature might change to `HiRes16Color( pointer font, pointer palette )`_
+_API CHANGED: - was `HiRes16Color( pointer font )``_
 
 When instancing a screen, it's best to set references to other screen modes to null first, as there might not be enough RAM to store both framebuffers simultaneously:
 
@@ -33,3 +33,7 @@ Draws a filled triangle.
 - `screen.flush()`
 
 Copies the framebuffer data to the LCD.
+
+- `screen.loadPalette( pointer palette )`
+
+Reads the given palette. Example: `screen.loadPalette( Pico8.palette() );`
