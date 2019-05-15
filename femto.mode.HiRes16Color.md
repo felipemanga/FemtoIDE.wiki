@@ -5,7 +5,7 @@ A framebuffer-based mode with a 220x176 resolution and a 16-color palette.
 ## Initialization
 `HiRes16Color screen = new HiRes16Color( palette, font );`
 
-_API CHANGED: - was `HiRes16Color( pointer font )``_
+*API CHANGED: - was `HiRes16Color( pointer font )`*
 
 When instancing a screen, it's best to set references to other screen modes to null first, as there might not be enough RAM to store both framebuffers simultaneously:
 
