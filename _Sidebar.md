@@ -11,3 +11,8 @@
 * [Buttons](femto.input.Button)
 * [Images](femto.Image)
 * [Sprites](femto.Sprite)
+
+### Java
+* [System](java.System)
+* [Runtime](java.Runtime)
+* [Math](java.Math)
