@@ -15,3 +15,29 @@ Return the maximum value, Type can be one of: int, float, uint, byte, double
 - `min( Type a, Type b)`
 
 Return the minimum value, Type can be one of: int, float, uint, byte, double
+
+- `abs( Type a)`
+
+Return the absolute value, Type can be one of: int, float, long, double
+
+- `floor( float a)`
+
+Return the largest integer less than or equal to the given number
+
+- `round( float a)`
+
+Return the value of a number rounded to the nearest integer
+
+- `ceil( float a)`
+
+Return the smallest integer greater than or equal to a given number
+
+- `random()`
+
+Return a random float number between >=0 and < of 1
+
+- `random(int min, int max)`
+
+Return a random int number between >=`min` and < of `max`
+
+
