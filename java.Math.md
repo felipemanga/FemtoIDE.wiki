@@ -36,8 +36,19 @@ Return the smallest integer greater than or equal to a given number
 
 Return a random float number between >=0 and < of 1
 
-- `random(int min, int max)`
+- `random( int min, int max )`
 
 Return a random int number between >=`min` and < of `max`
 
+- `cos( float angle )`
+
+Return the cosinus of the angle expressed in radians
+
+- `sin( float angle )`
+
+Return the sinusof the angle expressed in radians
+
+- `sqrt( float x)`
+
+Return the square root of the float value passed
 
