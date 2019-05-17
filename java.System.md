@@ -2,6 +2,9 @@
 
 Only some methods of the Java Library are actually implemented.
 
-- `currentTimeMillis`
+## Methods
 
-Return a long containing the elapsed millisecond from boot time.
+- `long currentTimeMillis()`
+
+Return the elapsed milliseconds since January 1st, 1970.
+
