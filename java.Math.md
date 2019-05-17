@@ -48,6 +48,10 @@ Return the cosinus of the angle expressed in radians
 
 Return the sinusof the angle expressed in radians
 
+- `atan2( float fy, float fx )`
+
+Returns the arctangent of the quotient of its arguments, as a numeric value between PI and -PI radians. The number returned represents the counterclockwise angle in radians between the positive X axis and the point (x, y).
+
 - `sqrt( float x)`
 
 Return the square root of the float value passed
