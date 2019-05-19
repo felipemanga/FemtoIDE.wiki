@@ -16,3 +16,7 @@
 * [System](java.System)
 * [Runtime](java.Runtime)
 * [Math](java.Math)
+
+---
+### Examples and snippets
+* [Sin Cos](example.SinCos)
