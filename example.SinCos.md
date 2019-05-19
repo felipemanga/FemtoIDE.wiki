@@ -54,7 +54,7 @@ public class Game {
             pointY = centerY + (radious * sinVal);
 
             //Circumference
-            screen.drawCircle(centerX, centerY, (int)radious, 5, false);
+            screen.drawCircle(centerX, centerY, radious, 5, false);
 
             //Sin values
             screen.drawLine(pointX, centerY, pointX, pointY, 12, false);
