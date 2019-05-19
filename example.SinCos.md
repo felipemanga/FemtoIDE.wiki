@@ -54,21 +54,21 @@ public class Game {
             pointY = centerY + (radious * sinVal);
 
             //Circumference
-            screen.drawCircle((int) centerX, (int) centerY, (int) radious, 5);
+            screen.drawCircle(centerX, centerY, (int)radious, 5, false);
 
             //Sin values
-            screen.drawLine((int) pointX, (int) centerY, (int) pointX, (int) pointY, 12);
-            screen.drawLine((int) centerX, (int) centerY, (int) pointX, (int) centerY, 9);
+            screen.drawLine(pointX, centerY, pointX, pointY, 12, false);
+            screen.drawLine(centerX, centerY, pointX, centerY, 9, false);
 
             //Cos values
-            screen.drawLine((int) centerX, (int) pointY, (int) pointX, (int) pointY, 9);
-            screen.drawLine((int) centerX, (int) centerY, (int) centerX, (int) pointY, 12);
+            screen.drawLine(centerX, pointY, pointX, pointY, 9, false);
+            screen.drawLine(centerX, centerY, centerX, pointY, 12, false);
 
             //Center to point
-            screen.drawLine((int) centerX, (int) centerY, (int) pointX, (int) pointY, 4);
+            screen.drawLine(centerX, centerY, pointX, pointY, 4, false);
 
             //Point
-            screen.fillCircle((int) pointX, (int) pointY, 2, 3);
+            screen.fillCircle(pointX, pointY, 2, 3, false);
 
             if (!pause)
                 angle += angleInc;
