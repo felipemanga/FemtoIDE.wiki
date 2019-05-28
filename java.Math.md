@@ -42,11 +42,11 @@ Return a random int number between >=`min` and < of `max`
 
 - `cos( float angle )`
 
-Return the cosinus of the angle expressed in radians
+Return the cosinus of the angle expressed in radians ([example](example.SinCos))
 
 - `sin( float angle )`
 
-Return the sinusof the angle expressed in radians
+Return the sinusof the angle expressed in radians ([example](example.SinCos))
 
 - `atan2( float fy, float fx )`
 
