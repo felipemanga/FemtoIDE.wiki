@@ -2,6 +2,10 @@
 
 [[Installation]]
 
+### FemtoIDE
+* [LoadProject](femtoide.LoadProject)
+* [MainScreen](femtoide.MainScreen)
+
 ### FemtoLib
 * [ScreenMode](femto.mode.ScreenMode)
 
