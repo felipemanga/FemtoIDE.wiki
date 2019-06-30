@@ -8,27 +8,27 @@ Mathematics (from Greek μάθημα máthēma, "knowledge, study, learning") in
 
 Return a precise enough value of PI as float
 
-- `max( Type a, Type b)`
+- `max( Type a, Type b )`
 
 Return the maximum value, Type can be one of: int, float, uint, byte, double
 
-- `min( Type a, Type b)`
+- `min( Type a, Type b )`
 
 Return the minimum value, Type can be one of: int, float, uint, byte, double
 
-- `abs( Type a)`
+- `abs( Type a )`
 
 Return the absolute value, Type can be one of: int, float, long, double
 
-- `floor( float a)`
+- `floor( float a )`
 
 Return the largest integer less than or equal to the given number
 
-- `round( float a)`
+- `round( float a )`
 
 Return the value of a number rounded to the nearest integer
 
-- `ceil( float a)`
+- `ceil( float a )`
 
 Return the smallest integer greater than or equal to a given number
 
@@ -52,7 +52,7 @@ Return the sine of the angle expressed in radians ([example](example.SinCos))
 
 Returns the arctangent of the quotient of its arguments, as a numeric value between PI and -PI radians. The number returned represents the counterclockwise angle in radians between the positive X axis and the point (x, y).
 
-- `sqrt( float x)`
+- `sqrt( float x )`
 
 Return the square root of the float value passed
 
