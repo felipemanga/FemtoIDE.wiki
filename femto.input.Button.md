@@ -22,5 +22,5 @@ The button names are: Up, Down, Left, Right, A, B, C, D (the flash button).
 
 ## Methods
 
--`boolean isPressed()` returns true while the player is pressing the button.
+-`boolean isPressed()` returns true while the player is pressing the button.  
 -`boolean justPressed()` returns true just one time when the player pressed the button.
