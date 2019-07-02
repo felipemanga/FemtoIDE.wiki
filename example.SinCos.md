@@ -9,7 +9,7 @@ import femto.font.TIC80;
 import femto.palette.Pico8;
 import Math;
 
-public class Game {
+public class Main {
 
     public static void main(String[] args) {
         HiRes16Color screen = new HiRes16Color(Pico8.palette(), TIC80.font());
