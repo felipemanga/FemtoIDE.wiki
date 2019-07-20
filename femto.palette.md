@@ -4,6 +4,8 @@ Certain screen modes require palettes, or lists of colors, to work.
 You can import Jasc `.pal` files for this: they will become classes with a `.palette()` method meant to be used like this:
 `screen = new HiRes16Color( MyColors.palette(), font );`
 
+For a preview of what a palette looks like, have a look [here](https://lospec.com/palette-list/).
+
 ## Built-in Palettes
 The following palettes are inside the `femto.palettes` package.
 
