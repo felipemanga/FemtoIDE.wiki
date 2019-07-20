@@ -3,6 +3,9 @@
 [[Installation]]
 
 ### [FemtoIDE](FemtoIDE)
+* [Scripting](scripting)
+* [Configuration](configuration)
+* [Console](console)
 * [C++ Projects](CxxProjects)
 * [Java Projects](JavaProjects)
 
