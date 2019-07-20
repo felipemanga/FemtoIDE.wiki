@@ -2,9 +2,9 @@
 
 [[Installation]]
 
-### FemtoIDE
-* [LoadProject](femtoide.LoadProject)
-* [MainScreen](femtoide.MainScreen)
+### [FemtoIDE](FemtoIDE)
+* [C++ Projects](CxxProjects)
+* [Java Projects](JavaProjects)
 
 ### FemtoLib
 * [ScreenMode](femto.mode.ScreenMode)
