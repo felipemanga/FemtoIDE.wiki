@@ -29,3 +29,4 @@
 ---
 ### Examples and snippets
 * [Sin Cos](example.SinCos)
+* [Intervalometer](example.Intervalometer)
