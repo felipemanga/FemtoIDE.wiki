@@ -11,6 +11,7 @@
 * [Java Projects](JavaProjects)
 
 ### FemtoLib
+* [Game and State](GameAndState)
 * [ScreenMode](femto.mode.ScreenMode)
 
     * [HiRes16Color](femto.mode.HiRes16Color)
