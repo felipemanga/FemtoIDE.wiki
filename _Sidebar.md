@@ -20,6 +20,7 @@
 * [Buttons](femto.input.Button)
 * [Images](femto.Image)
 * [Sprites](femto.Sprite)
+* [Sounds](femto.Mixer)
 
 ### Java
 * [System](java.System)
@@ -30,3 +31,4 @@
 ### Examples and snippets
 * [Sin Cos](example.SinCos)
 * [Intervalometer](example.Intervalometer)
+* [Sound Effects](example.SoundEffects)
