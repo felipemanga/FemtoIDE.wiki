@@ -18,14 +18,10 @@ class Main extends State {
 
     void init(){
         // create an instance of each sound
-        s1 = new S1();
-        s2 = new S2();
-        s3 = new S3();
-
-        // put each one on its own channel so they don't cut each other off
-        s1.channel = 0;
-        s2.channel = 1;
-        s3.channel = 2;
+        // put each one on its own channel (up to 4 channels) so they don't cut each other off
+        s1 = new S1(0);
+        s2 = new S2(1);
+        s3 = new S3(2);
 
         // Initialize the Mixer at 8khz
         Mixer.init(8000);
