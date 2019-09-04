@@ -6,6 +6,19 @@ You can import Jasc `.pal` files for this: they will become classes with a `.pal
 
 For a preview of what a palette looks like, have a look [here](https://lospec.com/palette-list/).
 
+## Use custom Palettes in project
+Put a .pal file in your project. JASC Palette file format it's a plain text file:  
+The **first** line of data contains the text 'JASC-PAL', leave it this way.  
+The **second** line contains the text '0100', don't know what this means, just leave it like this.  
+The **third** line contains the text '16'. This is the number of colors in the palette.  
+After that, there are as much lines of text as the numbers of colors, containing 3 numbers per line, with spaces between them.  
+These numbers are respectively the Red, Green and Blue values (the so-called RGB palette). For example, the color white would be '255 255 255' and black '0 0 0' (255 is the most bright, 0 the less bright) 
+
+In you code remember to import you palette like this:  
+`import NameOfYourPaletteFile;`  
+and then init the screen mode like:  
+`screen = new HiRes16Color(NameOfYourPaletteFile.palette(), TIC80.font());`
+
 ## Built-in Palettes
 The following palettes are inside the `femto.palettes` package.
 
