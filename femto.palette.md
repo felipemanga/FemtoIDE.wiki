@@ -14,6 +14,8 @@ The **third** line contains the text '16'. This is the number of colors in the p
 After that, there are as much lines of text as the numbers of colors, containing 3 numbers per line, with spaces between them.  
 These numbers are respectively the Red, Green and Blue values (the so-called RGB palette). For example, the color white would be '255 255 255' and black '0 0 0' (255 is the most bright, 0 the less bright) 
 
+> **N.B. First color of the palette will be consider the transparent one, when converting images.**
+
 In you code remember to import you palette like this:  
 `import NameOfYourPaletteFile;`  
 and then init the screen mode like:  
