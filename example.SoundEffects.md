@@ -13,6 +13,8 @@ class Main extends State {
     S3 s3;
 
     public static void main(String[] args){
+        // Initialize the Mixer at 8khz
+        Mixer.init(8000);
         Game.run( TIC80.font(), new Main() );
     }
 
@@ -22,9 +24,6 @@ class Main extends State {
         s1 = new S1(0);
         s2 = new S2(1);
         s3 = new S3(2);
-
-        // Initialize the Mixer at 8khz
-        Mixer.init(8000);
     }
         
     void update(){
