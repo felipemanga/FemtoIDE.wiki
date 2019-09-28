@@ -21,6 +21,7 @@
 * [Images](femto.Image)
 * [Sprites](femto.Sprite)
 * [Sounds](femto.Mixer)
+* [Cookies](femto.Cookies)
 
 ### Java
 * [System](java.System)
