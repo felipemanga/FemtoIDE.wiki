@@ -33,3 +33,4 @@
 * [Sin Cos](example.SinCos)
 * [Intervalometer](example.Intervalometer)
 * [Sound Effects](example.SoundEffects)
+* [Cookies](example.Cookies)
