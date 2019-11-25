@@ -22,12 +22,15 @@ The package can be updated using BREW by following these instructions:
 3. If the screen prompts you to enter a password, please enter your Mac's user password to continue. When you type the password, it won't be displayed on screen, but the system would accept it. So just type your password and press ENTER/RETURN key. Then wait for the command to finish.
 
 4.  Install sdl2.
+
 ```   brew install sdl2```
 
 5.  Install sdl2_net.
+
 ```   brew install sdl2_net```
 
 6.  Install sdl2_image.
+
 ```   brew install sdl2_image```
 
  
