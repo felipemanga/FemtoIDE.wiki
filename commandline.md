@@ -7,4 +7,5 @@ For example:
 `IDE "Hello Java" compileAndRun`
 
 Note that, at the moment, it is not possible to call commands that require parameters.
+
 See also: [list of commands](commands)
