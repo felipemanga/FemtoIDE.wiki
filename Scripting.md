@@ -16,3 +16,5 @@ All of the Nodejs APIs are available, but to facilitate common operations, the f
 * `log(...args)`: Prints its arguments in the console.
 
 * `dir(folderName) -> String[]`: Returns an array with the names of the files inside `folderName`. Path is relative to the project's root. Returns null on error.
+
+* You can also use "APP.[command](commands)()"
