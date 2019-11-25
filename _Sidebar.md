@@ -7,6 +7,7 @@
 * [Scripting](scripting)
 * [Configuration](configuration)
 * [Console](console)
+* [Commandline](commandline)
 * [C++ Projects](CxxProjects)
 * [Java Projects](JavaProjects)
 
