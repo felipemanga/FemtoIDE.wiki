@@ -8,6 +8,7 @@
 * [Configuration](configuration)
 * [Console](console)
 * [Commandline](commandline)
+* [Commands](commands)
 * [C++ Projects](CxxProjects)
 * [Java Projects](JavaProjects)
 
