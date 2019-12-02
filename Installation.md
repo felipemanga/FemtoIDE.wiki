@@ -2,6 +2,10 @@
 
 Just download the Windows zip, extract and run IDE.exe.
 
+# Macintosh
+
+See [installing on a macintosh](../Installing-on-a-Macintosh).
+
 # Fedora
 
 Before you can run the IDE's emulator, you must download the SDL2 libraries with the following command:
