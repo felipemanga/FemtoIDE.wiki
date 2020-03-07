@@ -9,7 +9,7 @@ See [installing on a macintosh](../Installing-on-a-Macintosh).
 # Fedora
 
 Before you can run the IDE's emulator, you must download the SDL2 libraries with the following command:
-`sudo dnf install SDL2 SDL2_net SDL2_image`
+`sudo dnf install SDL2 SDL2_net SDL2_image ncurses-compat-libs`
 
 Once that's done, extract the Linux release and run IDE.
 
