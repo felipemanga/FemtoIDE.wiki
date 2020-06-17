@@ -4,7 +4,7 @@ Just download the Windows zip, extract and run IDE.exe.
 
 # Macintosh
 
-See [installing on a macintosh](../Installing-on-a-Macintosh).
+See [[Installing on a Macintosh|Installing-on-a-Macintosh]].
 
 # Fedora
 
