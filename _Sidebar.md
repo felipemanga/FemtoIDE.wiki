@@ -3,6 +3,7 @@
 [[Installation]]
 
 ### [FemtoIDE](FemtoIDE)
+* [Editor](editor)
 * [Plugins](plugins)
 * [Scripting](scripting)
 * [Configuration](configuration)
