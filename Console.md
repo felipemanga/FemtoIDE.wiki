@@ -9,5 +9,5 @@ You can also use it for evaluating javascript expressions by using the `=` prefi
 Pressing the up/down keys will show the previous commands you typed, as it would in a terminal.
 
 Common debugging commands:
-* `p points` - prints the value of points variable
-* `x/30c workBuffer` - prints the memory area starting from the workBuffer. Prints 30 characters(bytes). 
+* `p points` - Prints the value of the points variable
+* `x/30c workBuffer` - Prints the memory area starting from the workBuffer(pointer). Prints 30 characters(bytes). 
