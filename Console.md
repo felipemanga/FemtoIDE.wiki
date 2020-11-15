@@ -11,3 +11,4 @@ Pressing the up/down keys will show the previous commands you typed, as it would
 Common debugging commands:
 * `p points` - Prints the value of the points variable
 * `x/30c workBuffer` - Prints the memory area starting from the workBuffer(pointer). Prints 30 characters(bytes). 
+* `p/x *workBuffer@30` - Prints the array workBuffer. Prints first 30 bytes as hex values.
