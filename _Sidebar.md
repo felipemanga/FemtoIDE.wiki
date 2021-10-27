@@ -2,7 +2,7 @@
 
 [[Installation]]
 
-### [FemtoIDE](FemtoIDE)
+### FemtoIDE
 * [Editor](editor)
 * [Plugins](plugins)
 * [Scripting](scripting)
