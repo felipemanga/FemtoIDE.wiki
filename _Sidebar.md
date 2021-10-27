@@ -10,10 +10,9 @@
 * [Console](console)
 * [Commandline](commandline)
 * [Commands](commands)
-* [C++ Projects](CxxProjects)
 * [Java Projects](JavaProjects)
 
-### FemtoLib
+### FemtoLib (Java)
 * [Game and State](Game-And-State)
 * [ScreenMode](femto.mode.ScreenMode)
 
