@@ -10,7 +10,6 @@
 * [Console](console)
 * [Commandline](commandline)
 * [Commands](commands)
-* [Java Projects](JavaProjects)
 
 ### FemtoLib (Java)
 * [Game and State](Game-And-State)
