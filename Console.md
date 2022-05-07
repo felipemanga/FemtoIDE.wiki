@@ -15,3 +15,5 @@ Common debugging commands:
 * `watch foo` - Sets a watchpoint. Breaks when foo changes.
 * `where` - Shows the call stack. This list is not truncated like the one in the right window in FemtoIDE.
 * `f 5` - Swithes to the call stack frame #5.
+* `info locals` - Show local variables in the current function.
+* `info args` - Show argument variables in the current function.
