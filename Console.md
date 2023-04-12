@@ -8,7 +8,7 @@ You can also use it for evaluating javascript expressions by using the `=` prefi
 
 Pressing the up/down keys will show the previous commands you typed, as it would in a terminal.
 
-Common debugging commands:
+Common (gdb) debugging commands:
 * `p points` - Prints the value of the points variable
 * `set points=100` - Sets the value of the points variable to 100.
 * `x/30c workBuffer` - Prints the memory area starting from the workBuffer(pointer). Prints 30 characters(bytes). 
@@ -16,5 +16,6 @@ Common debugging commands:
 * `watch foo` - Sets a watchpoint. Breaks when foo changes.
 * `where` - Shows the call stack. This list is not truncated like the one in the right window in FemtoIDE.
 * `f 5` - Swithes to the call stack frame #5.
+* `jump 123` - Restarts executing from the line 123 in the current source file.
 * `info locals` - Show local variables in the current function.
 * `info args` - Show argument variables in the current function.
