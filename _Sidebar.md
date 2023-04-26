@@ -10,7 +10,7 @@
 * [Console](console)
 * [Commandline](commandline)
 * [Commands](commands)
-* [GlobalSearch](globalsearch)
+* [Global search](globalsearch)
 
 ### FemtoLib (Java)
 * [Game and State](Game-And-State)
